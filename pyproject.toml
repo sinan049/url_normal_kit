@@ -1,6 +1,6 @@
 [project]
 name = "url-normal-kit"
-version = "0.1.1"
+version = "0.1.2"
 description = "Rewrites URLs into a consistent form so equal ones match as text."
 requires-python = ">=3.10"
 dependencies = []
